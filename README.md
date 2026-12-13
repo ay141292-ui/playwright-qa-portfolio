@@ -1,10 +1,10 @@
 # Playwright QA Portfolio
 
-![Playwright Tests](https://github.com/GITHUB_USER/playwright-qa-portfolio/actions/workflows/playwright.yml/badge.svg)
+![Playwright Tests](https://github.com/ay141292-ui/playwright-qa-portfolio/actions/workflows/playwright.yml/badge.svg)
 
 A production-style test automation framework built with **Playwright + TypeScript**. It covers UI, API and accessibility testing, runs across browsers and a mobile viewport, and publishes an HTML report from CI on every push.
 
-**Latest test report:** https://GITHUB_USER.github.io/playwright-qa-portfolio/
+**Latest test report:** https://ay141292-ui.github.io/playwright-qa-portfolio/
 
 | Layer | Target app | What's covered |
 |---|---|---|
